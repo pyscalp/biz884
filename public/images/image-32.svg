@@ -1,0 +1,6 @@
+// public/images/gallery-1.svg
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="200" height="200" rx="10" fill="#E53E3E"/>
+<path d="M100 40C100 40 130 60 130 90C130 120 100 140 100 140C100 140 70 120 70 90C70 60 100 40 100 40Z" fill="#DD6B20"/>
+<circle cx="100" cy="90" r="15" fill="#ECC94B"/>
+</svg>
